@@ -1,0 +1,38 @@
+{
+    "responses": [
+        {
+            "question": "hello",
+            "answer": "Hello! How can I assist you today?"
+        },
+        {
+            "question": "hi",
+            "answer": "Hello! How can I assist you today?"
+        },
+        {
+            "question": "admission",
+            "answer": "For admission inquiries, please visit our admissions page or contact the admissions office at admission.zcoer@zealeducation.com.",
+            "link": "https://zcoer.in/admission-procedure/"
+        },
+        {
+            "question": "courses",
+            "answer": "We offer a variety of courses. You can find more information on our courses page.",
+            "link": "https://zcoer.in/program-intake/"
+        },
+        {
+            "question": "faculty",
+            "answer": "Our faculty members are highly qualified. You can find more information on our faculty page."
+        },
+        {
+            "question": "contact",
+            "answer": "You can contact us at zcoer@zealeducation.com or call us at 020-67206000."
+        },
+        {
+            "question": "bye",
+            "answer": "Goodbye! Have a great day!"
+        },
+        {
+            "question": "placements",
+            "answer": "When it comes to Placement, we at Zeal strive to tap the top companies for Pool campus. We have associated with many well-renowned companies and Zeal has students all across the world chasing their goals and excelling in life."
+        }
+    ]
+}
